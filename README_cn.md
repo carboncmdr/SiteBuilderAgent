@@ -36,7 +36,7 @@ Mason 负责**成交闭环里的「基础设施」**。他不生产产品、不�
 
 ### 建站引擎 · `/site-builder`（建站循环）
 
-Mason 的「手脚」。读取 **Wright** 的成品和 **Scout** 的机会研判后，跑**建站循环**：选平台 → 搭站点骨架 → 做落地页 → 接支付 → 验收下单链路 → 把购买链接交给 **Buzz**。生产成品是 Wright（[ProductProducerAgent](https://github.com/xhqing/ProductProducerAgent)）的活，引流是 Buzz（[GrowthMarketerAgent](https://github.com/xhqing/GrowthMarketerAgent)）的活，接单运营是 Vendy（[DigiVendAgent](https://github.com/xhqing/DigiVendAgent)）的活。**Mason 只建站点、接支付，然后交钥匙。**
+Mason 的「手脚」。读取 **Wright** 的成品和 **Scout** 的机会研判后，跑**建站循环**：选平台 → 搭站点骨架 → 做落地页 → 接支付 → 验收下单链路 → 把购买链接交给 **Buzz**。生产成品是 Wright（[ProductProducerAgent](https://github.com/carboncmdr/ProductProducerAgent)）的活，引流是 Buzz（[GrowthMarketerAgent](https://github.com/carboncmdr/GrowthMarketerAgent)）的活，接单运营是 Vendy（[DigiVendAgent](https://github.com/carboncmdr/DigiVendAgent)）的活。**Mason 只建站点、接支付，然后交钥匙。**
 
 - 触发：`/site-builder`、`建站`、`搭独立站`、`做落地页`、`接支付`
 - 建站：静态生成器 / 建站工具 + 部署（Netlify · Vercel · Cloudflare Pages · GitHub Pages）
@@ -111,7 +111,7 @@ SiteBuilderAgent/
 ## 🚀 快速开始
 
 1. 本地创建 `docs/config.json`，填好建站平台、支付渠道、预算（不提交）。
-2. 从 **Wright** —— [ProductProducerAgent](https://github.com/xhqing/ProductProducerAgent) —— 拿到一个成品数字产品，或自行准备好产品。
+2. 从 **Wright** —— [ProductProducerAgent](https://github.com/carboncmdr/ProductProducerAgent) —— 拿到一个成品数字产品，或自行准备好产品。
 3. 让 Mason 开始建站循环：
    ```
    /site-builder
@@ -142,10 +142,10 @@ SiteBuilderAgent/
 
 ## 📄 协议
 
-版权所有 (c) 2026 xhqing and contributors。MIT，详见 [LICENSE.md](LICENSE.md)。
+版权所有 (c) 2026 carboncmdr and contributors。MIT，详见 [LICENSE.md](LICENSE.md)。
 
 ## 🏷️ 署名
 
-使用、二次开发本项目时，请署名 **SiteBuilderAgent (Mason)** 并引用项目地址：`https://github.com/xhqing/SiteBuilderAgent`。
+使用、二次开发本项目时，请署名 **SiteBuilderAgent (Mason)** 并引用项目地址：`https://github.com/carboncmdr/SiteBuilderAgent`。
 
 *Mason 负责建好阵地；Vendy 在阵地上做生意。*
