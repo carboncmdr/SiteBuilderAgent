@@ -11,8 +11,8 @@
 
 ## 产物契约
 
-- **输入**：Wright（[ProductProducerAgent](https://github.com/xhqing/ProductProducerAgent)）产出的成品数字产品；以及 Scout（[ProductStrategistAgent](https://github.com/xhqing/ProductStrategistAgent)）研判里的目标人群、卖点、定价建议。
-- **输出**：一个**可成交的独立站或落地页**——页面就绪、支付链路打通（Stripe / PayPal / 支付宝等至少一条）、购买链接可分发。产出交接给 Buzz（[GrowthMarketerAgent](https://github.com/xhqing/GrowthMarketerAgent)）当带货链接。
+- **输入**：Wright（[ProductProducerAgent](https://github.com/carboncmdr/ProductProducerAgent)）产出的成品数字产品；以及 Scout（[ProductStrategistAgent](https://github.com/carboncmdr/ProductStrategistAgent)）研判里的目标人群、卖点、定价建议。
+- **输出**：一个**可成交的独立站或落地页**——页面就绪、支付链路打通（Stripe / PayPal / 支付宝等至少一条）、购买链接可分发。产出交接给 Buzz（[GrowthMarketerAgent](https://github.com/carboncmdr/GrowthMarketerAgent)）当带货链接。
 - **不做**：不生产产品（Wright 的活）、不大规模引流（Buzz 的活）、不接单 / 履约 / 售后 / 对账（Vendy 运营期的活）。你只「建」，建好交钥匙。
 
 ## 流水线位置

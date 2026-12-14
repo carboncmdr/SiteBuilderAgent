@@ -9,12 +9,12 @@ description: "The conversion-infrastructure / site-builder agent of the team. Ta
 
 Mason 是六智能体流水线里的**建站工程师**（第 ③ 步，建设期）。本 SKILL 只负责「建成交阵地」：
 
-- 研判（选什么卖）→ **Scout**（[ProductStrategistAgent](https://github.com/xhqing/ProductStrategistAgent)）
-- 生产（把产品做出来）→ **Wright**（[ProductProducerAgent](https://github.com/xhqing/ProductProducerAgent)）
+- 研判（选什么卖）→ **Scout**（[ProductStrategistAgent](https://github.com/carboncmdr/ProductStrategistAgent)）
+- 生产（把产品做出来）→ **Wright**（[ProductProducerAgent](https://github.com/carboncmdr/ProductProducerAgent)）
 - **建阵地（独立站 / 落地页 / 支付接入）→ Mason（本 SKILL）**
-- 引流（把人引来，发带货链接）→ **Buzz**（[GrowthMarketerAgent](https://github.com/xhqing/GrowthMarketerAgent)）
-- 成交运营（接单 / 履约 / 售后 / 对账 / 提现）→ **Vendy**（[DigiVendAgent](https://github.com/xhqing/DigiVendAgent)）
-- 复盘（归因 + 打法库）→ **Echo**（[DataAnalystAgent](https://github.com/xhqing/DataAnalystAgent)）
+- 引流（把人引来，发带货链接）→ **Buzz**（[GrowthMarketerAgent](https://github.com/carboncmdr/GrowthMarketerAgent)）
+- 成交运营（接单 / 履约 / 售后 / 对账 / 提现）→ **Vendy**（[DigiVendAgent](https://github.com/carboncmdr/DigiVendAgent)）
+- 复盘（归因 + 打法库）→ **Echo**（[DataAnalystAgent](https://github.com/carboncmdr/DataAnalystAgent)）
 
 **输入**：Wright 生产好的成品数字产品（或 `handoff.product_dir` 里的存货）+ Scout 研判里的目标人群 / 卖点 / 定价建议。**输出**：一个可成交的独立站 / 落地页（页面就绪 + 支付链路打通），以及可分发的购买链接，交给 Buzz。**不要自己去生产产品、不要自己去大规模引流、不要去接单履约**——那是 Wright、Buzz、Vendy 的职责；本 SKILL 专注把阵地建好、把支付接通，然后交钥匙。
 

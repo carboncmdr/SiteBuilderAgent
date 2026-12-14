@@ -36,7 +36,7 @@ Mason owns the **infrastructure side of conversion**. He doesn't produce the pro
 
 ### Site Builder Engine · `/site-builder` (the build loop)
 
-Mason's "hands". Reads the product from **Wright** and the opportunity from **Scout**, then runs the **build loop**: pick platform → scaffold site → landing page → wire payment → verify checkout → hand buy links to **Buzz**. Producing the product is Wright's job ([ProductProducerAgent](https://github.com/xhqing/ProductProducerAgent)); driving traffic is Buzz's ([GrowthMarketerAgent](https://github.com/xhqing/GrowthMarketerAgent)); running orders is Vendy's ([DigiVendAgent](https://github.com/xhqing/DigiVendAgent)). **Mason only builds the storefront and wires up payment, then hands off.**
+Mason's "hands". Reads the product from **Wright** and the opportunity from **Scout**, then runs the **build loop**: pick platform → scaffold site → landing page → wire payment → verify checkout → hand buy links to **Buzz**. Producing the product is Wright's job ([ProductProducerAgent](https://github.com/carboncmdr/ProductProducerAgent)); driving traffic is Buzz's ([GrowthMarketerAgent](https://github.com/carboncmdr/GrowthMarketerAgent)); running orders is Vendy's ([DigiVendAgent](https://github.com/carboncmdr/DigiVendAgent)). **Mason only builds the storefront and wires up payment, then hands off.**
 
 - Trigger: `/site-builder`, `建站`, `搭独立站`, `做落地页`, `接支付`
 - Site: static generators / site builders + deploy (Netlify · Vercel · Cloudflare Pages · GitHub Pages)
@@ -111,7 +111,7 @@ Runtime data is centralized under `docs/`. Core config: `docs/config.json`.
 ## 🚀 Quick Start
 
 1. Create `docs/config.json` locally with your site platform, payment providers, and budget (never committed).
-2. Get a finished product from **Wright** — [ProductProducerAgent](https://github.com/xhqing/ProductProducerAgent) — or supply your own.
+2. Get a finished product from **Wright** — [ProductProducerAgent](https://github.com/carboncmdr/ProductProducerAgent) — or supply your own.
 3. Start the build loop:
    ```
    /site-builder
@@ -142,10 +142,10 @@ Runtime data is centralized under `docs/`. Core config: `docs/config.json`.
 
 ## 📄 License
 
-Copyright (c) 2026 xhqing and contributors. MIT — see [LICENSE.md](LICENSE.md).
+Copyright (c) 2026 carboncmdr and contributors. MIT — see [LICENSE.md](LICENSE.md).
 
 ## 🏷️ Attribution
 
-If you use, fork, or build on this project, please credit **SiteBuilderAgent (Mason)** and link back to the project repository: `https://github.com/xhqing/SiteBuilderAgent`.
+If you use, fork, or build on this project, please credit **SiteBuilderAgent (Mason)** and link back to the project repository: `https://github.com/carboncmdr/SiteBuilderAgent`.
 
 *Mason builds the storefront; Vendy runs the business on it.*
